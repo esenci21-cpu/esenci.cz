@@ -451,7 +451,7 @@ def generate_html_single(name, latin, slug, url, typ, popis, parsed, fullname=No
       <a href="{url}" target="_blank" rel="noopener" class="btn-orange" style="font-size:1rem; padding:0.75rem 2rem;">
         Chcete {display_name} vyzkoušet? →
       </a>
-      <p style="font-size:0.8rem; color:var(--text-light); margin:0.75rem 0 0;">Jako registrovaný zákazník získáte slevu až 50 % na vybrané produkty.</p>
+      <p style="font-size:1rem; color:var(--text-light); margin:1rem 0 0;"><a href="./vyhody-registrace.html" style="color:var(--orange); text-decoration:underline; font-weight:600;">Výhody registrace u BEWIT →</a></p>
     </div>
 
   </div>
@@ -635,7 +635,7 @@ def generate_html_blend(name, slug, url, popis, fullname, parsed):
       <a href="{url}" target="_blank" rel="noopener" class="btn-orange" style="font-size:1rem; padding:0.75rem 2rem;">
         Chcete {display_name} vyzkoušet? →
       </a>
-      <p style="font-size:0.8rem; color:var(--text-light); margin:0.75rem 0 0;">Jako registrovaný zákazník získáte slevu až 50 % na vybrané produkty.</p>
+      <p style="font-size:1rem; color:var(--text-light); margin:1rem 0 0;"><a href="./vyhody-registrace.html" style="color:var(--orange); text-decoration:underline; font-weight:600;">Výhody registrace u BEWIT →</a></p>
     </div>
 
   </div>
