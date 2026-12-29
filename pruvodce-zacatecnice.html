@@ -12,6 +12,17 @@
   <link rel="stylesheet" href="./style.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="d27b85f2-d2a8-42a9-81e3-b542b755bde2"></script>
 <script defer src="/bewit-track.js"></script>
+<style>
+  .kurz-karta { background:#fff; border-radius:16px; margin:0 0 1rem; box-shadow:0 2px 10px rgba(0,0,0,0.05); overflow:hidden; }
+  .kurz-karta summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:1.25rem; padding:1.5rem; }
+  .kurz-karta summary::-webkit-details-marker { display:none; }
+  .kurz-karta summary::after { content:"▾"; margin-left:auto; color:var(--orange); font-size:1.6rem; }
+  .kurz-karta[open] summary::after { content:"▴"; }
+  .kurz-ikona { font-size:2rem; min-width:3rem; text-align:center; }
+  .kurz-nazev { display:block; font-family:'Playfair Display', serif; font-weight:700; font-size:1.25rem; color:var(--dark); }
+  .kurz-pocet { display:block; font-size:0.9rem; color:var(--text-light); margin-top:0.2rem; }
+  .kurz-obsah { padding:0 1.5rem 0.5rem; }
+</style>
 </head>
 <body>
 
@@ -61,7 +72,11 @@
 
     <h2 class="section-title">Průvodce</h2>
 
-    <p style="font-size: 0.85rem; color: var(--orange); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; margin: 0 0 0.5rem;">Základy</p>
+    <p style="text-align:center; margin:0 0 2rem;"><a href="./lekce-vitejte.html" class="btn-orange">Začít první lekcí →</a></p>
+
+    <details class="kurz-karta">
+      <summary><span class="kurz-ikona">🌿</span><span><span class="kurz-nazev">Základy</span><span class="kurz-pocet">Lekce 1–12</span></span></summary>
+      <div class="kurz-obsah">
 
     <a href="./lekce-vitejte.html" style="text-decoration: none; color: inherit;">
       <div style="display: flex; gap: 1.25rem; align-items: flex-start; padding: 1.5rem 0; border-bottom: 1px solid #e0d9d0;" onmouseover="this.style.background='#faf8f5'" onmouseout="this.style.background='none'">
@@ -207,7 +222,12 @@
       </div>
     </a>
 
-    <p style="font-size: 0.85rem; color: var(--orange); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; margin: 2rem 0 0.5rem;">Recepty pro tělo a mysl</p>
+      </div>
+    </details>
+
+    <details class="kurz-karta">
+      <summary><span class="kurz-ikona">🌸</span><span><span class="kurz-nazev">Recepty pro tělo a mysl</span><span class="kurz-pocet">Lekce 13–23</span></span></summary>
+      <div class="kurz-obsah">
 
     <a href="./lekce-rollon.html" style="text-decoration: none; color: inherit;">
       <div style="display: flex; gap: 1.25rem; align-items: flex-start; padding: 1.5rem 0; border-bottom: 1px solid #e0d9d0;" onmouseover="this.style.background='#faf8f5'" onmouseout="this.style.background='none'">
@@ -341,7 +361,12 @@
       </div>
     </a>
 
-    <p style="font-size: 0.85rem; color: var(--orange); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; margin: 2rem 0 0.5rem;">Vůně a domácnost</p>
+      </div>
+    </details>
+
+    <details class="kurz-karta">
+      <summary><span class="kurz-ikona">🏡</span><span><span class="kurz-nazev">Vůně a domácnost</span><span class="kurz-pocet">Lekce 24–29</span></span></summary>
+      <div class="kurz-obsah">
 
     <a href="./vytvorte-si-parfem.html" style="text-decoration: none; color: inherit;">
       <div style="display: flex; gap: 1.25rem; align-items: flex-start; padding: 1.5rem 0; border-bottom: 1px solid #e0d9d0;" onmouseover="this.style.background='#faf8f5'" onmouseout="this.style.background='none'">
@@ -414,6 +439,9 @@
         </div>
       </div>
     </a>
+
+      </div>
+    </details>
 
     <a href="./lekce-co-dal.html" style="text-decoration: none; color: inherit;">
       <div style="display: flex; gap: 1.25rem; align-items: flex-start; padding: 1.5rem 0;" onmouseover="this.style.background='#faf8f5'" onmouseout="this.style.background='none'">
